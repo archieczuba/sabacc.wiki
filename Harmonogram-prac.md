@@ -1,1 +1,2 @@
-fgh
+|   **Data**|             **Opis**           |
+|13.03.2016 | Rozpoczęcie prac koncepcyjnych |
