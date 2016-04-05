@@ -6,3 +6,4 @@
 * Wstępne założenia do projektu
 
 ***
+**cos tam**
