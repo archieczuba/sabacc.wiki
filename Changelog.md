@@ -6,4 +6,8 @@
 * Wstępne założenia do projektu
 
 ***
-**cos tam**
+**c 0.0.1**
+
+3.04.2016
+
+*Dodanie aktywności (gra, o twórcach, zasady)
