@@ -1,1 +1,1 @@
-_Strona w przygotowaniu prosimy o cierpliwość_
+![](http://imgur.com/5NPrkwH)
