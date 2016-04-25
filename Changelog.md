@@ -11,3 +11,9 @@
 3.04.2016
 
 * Dodanie aktywności (gra, o twórcach, zasady)
+***
+**v 0.0.2**
+
+25.04.2016
+
+*Stworzenie prostego trybu gry singleplayer
