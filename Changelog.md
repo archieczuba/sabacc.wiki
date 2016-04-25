@@ -11,6 +11,7 @@
 3.04.2016
 
 * Dodanie aktywności (gra, o twórcach, zasady)
+
 ***
 **v 0.0.2**
 
