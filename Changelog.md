@@ -17,4 +17,4 @@
 
 25.04.2016
 
-*Stworzenie prostego trybu gry singleplayer
+* Stworzenie prostego trybu gry singleplayer
