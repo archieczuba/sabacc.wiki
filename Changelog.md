@@ -18,3 +18,17 @@
 25.04.2016
 
 * Stworzenie prostego trybu gry singleplayer
+
+***
+**v 0.0.3**
+
+6.05.2016
+
+* Ukończenie prac nad prostym trybem multiplayer
+
+***
+**v 1.0.0**
+
+15.05.2016
+
+* Zakończenie prac nad podstawową wersją gry
