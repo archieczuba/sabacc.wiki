@@ -1,11 +1,11 @@
-#Nazwa aplikacji (robocza)
+#SabaccApp
 
-Sabacc
 
 #Opis:
 
-Gra karciana z uniwersum Gwiezdnych Wojen o nazwie Sabacc polagająca na uzyskaniu liczby 23 (-23) lub jak najbardziej zbliżonej na kartach wylosowanych z talii. Zasady są podobne do rzeczywistego BlackJack'a .
+Gra karciana inspirowana grą z uniwersum Gwiezdnych Wojen o nazwie Sabacc.
 
-[**Zasady gry**](http://star-wars.pl/Tekst/380)
+**Zasady gry**
 
+Gra polega na wylosowaniu kart z talii po czym gracze wybierają jedną z nich do pojedynku. Wygrywa karta o największej wadze.
 
